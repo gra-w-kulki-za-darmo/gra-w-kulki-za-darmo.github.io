@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gra-w-kulki-za-darmo.github.io/sitemap.xml

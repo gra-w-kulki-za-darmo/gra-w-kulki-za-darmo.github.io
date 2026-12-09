@@ -1,0 +1,23 @@
+{
+  "name": "Kulki Bubble za Darmo",
+  "short_name": "Kulki Bubble",
+  "description": "Gry kulki bubble za darmo – gra w kulki online bez reklam.",
+  "lang": "pl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10002b",
+  "theme_color": "#240046",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
